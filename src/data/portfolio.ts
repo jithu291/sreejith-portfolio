@@ -1,0 +1,237 @@
+export const profile = {
+  name: "Sreejith K",
+  role: "Full Stack Software Engineer",
+  location: "Abu Dhabi, UAE",
+  availability: "Visit Visa • Immediate Joiner",
+  nationality: "Indian",
+  phone: "+971 528553349",
+  email: "sreejithjithu291@gmail.com",
+  linkedin: "https://www.linkedin.com/in/sreejith291/",
+  github: "https://github.com/jithu291",
+  cvPath: "/Sreejith_K_Software_Engineer.pdf",
+  photoPath: "/profile.jpg",
+  summary:
+    "Full Stack Software Engineer with 3 years of experience building scalable web applications, enterprise SaaS platforms, and cloud-native solutions with React.js, Next.js, Node.js, TypeScript, and AWS. Experienced in microservices, microfrontends, secure APIs, LLM integration, CI/CD, and leading development work across teams.",
+  highlights: [
+    { value: "3+ Yrs", label: "Full Stack Experience" },
+    { value: "8+", label: "Enterprise & Client Apps" },
+    { value: "50%", label: "Faster CI/CD Turnaround" },
+    { value: "10K+", label: "Users Protected (RBAC)" },
+  ],
+};
+
+export const experiences = [
+  {
+    title: "Software Engineer",
+    company: "Geesesquads Software Services Pvt Ltd",
+    location: "Kochi, Kerala",
+    period: "Dec 2025 – Sep 2026",
+    bullets: [
+      "Spearheaded design and development of 3+ enterprise SaaS applications using React.js, TypeScript, Node.js, NestJS, MySQL, Firebase, and AWS, leading both frontend and backend modules in close collaboration with developers, stakeholders, and business teams.",
+      "Architected microservices and microfrontend systems across 5+ independent business domains, improving scalability, maintainability, and enabling parallel team deployments without cross-service dependencies.",
+      "Engineered secure REST APIs, JWT-based authentication systems, and Role-Based Access Control (RBAC) for enterprise workflows including billing, workspace management, user provisioning, and attendance tracking.",
+      "Built and deployed cloud-native infrastructure on AWS Lambda, ECS, Cognito, S3, SQS, and ECR with Docker containerization and GitHub Actions CI/CD pipelines, reducing deployment turnaround time by 50% through full automation.",
+      "Integrated 8+ third-party services — including DocuSign, payment gateways, Firebase, Opentech, Google Maps API, and email automation — to extend platform capabilities and streamline critical business workflows.",
+      "Drove architecture discussions, code reviews, and technical decision-making while mentoring junior team members, improving overall code quality and development consistency across the team.",
+    ],
+  },
+  {
+    title: "Software Developer",
+    company: "Pinetech IT Solutions",
+    location: "Infopark Koratty, Kerala",
+    period: "July 2024 – Nov 2025",
+    bullets: [
+      "Developed and maintained 5+ full-stack web applications using React.js, Next.js, Node.js, Express.js, TypeScript, and MySQL, delivering scalable, responsive solutions across multiple concurrent client projects.",
+      "Built and integrated RESTful APIs with third-party services including Stripe, Razorpay, NextAuth, and Nodemailer, enhancing application functionality and improving overall user experience by 45%.",
+      "Optimized application performance using Redis caching, BullMQ queue processing, and WebSocket-based real-time communication, achieving 55% reduction in load times and 40% faster API response times through efficient database queries and state management via Redux and Zustand.",
+      "Designed and delivered 50+ reusable, responsive UI components using Tailwind CSS, Ant Design, Shadcn/UI, and Material UI, ensuring mobile-first design and 98% cross-browser compatibility; managed database schema and migrations using Prisma ORM for type-safe, maintainable code.",
+      "Implemented secure authentication and authorization systems using OAuth, NextAuth, and JWT with Role-Based Access Control (RBAC), protecting data for 10,000+ users; collaborated in Agile/Scrum environments through sprint planning and code reviews.",
+      "Managed version control using Git/GitHub, following branching strategies and CI/CD best practices for streamlined deployment workflows, reducing deployment time by 30%.",
+    ],
+  },
+  {
+    title: "MERN Stack Developer",
+    company: "Luminar Technolab",
+    location: "Ernakulam, Kerala",
+    period: "Sept 2023 – June 2024",
+    bullets: [
+      "Completed intensive training in full-stack application development using MongoDB, Express.js, React.js, and Node.js.",
+      "Developed responsive and accessible user interfaces using React.js, HTML5, CSS3, JavaScript (ES6+), Bootstrap, and Tailwind CSS, implementing component-based architecture and reusable components.",
+      "Built full-stack applications using MERN stack technologies and Git version control.",
+    ],
+  },
+];
+
+export const projects = [
+  {
+    name: "Skyline Storage",
+    subtitle: "Enterprise Self-Storage Management Platform",
+    impact: "60% less frontend API complexity • 70% faster lease processing • 40% faster UI delivery",
+    techStack: [
+      "React.js",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "Strapi",
+      "MySQL",
+      "AWS Lambda",
+      "AWS Cognito",
+      "AWS S3",
+      "AWS SQS",
+      "AWS ECS",
+      "Docker",
+      "Module Federation",
+    ],
+    bullets: [
+      "Led end-to-end development of an enterprise-grade self-storage management platform using microservices and microfrontend architecture, delivering 6+ independently deployable services with isolated CI/CD pipelines.",
+      "Engineered scalable backend services across 6 core business domains, including billing, leasing and facility management, automating workflows and reducing manual work.",
+      "Designed and implemented a Backend-for-Frontend (BFF) gateway to orchestrate communication across multiple microservices, reducing frontend API complexity by 60% and simplifying cross-domain data consumption.",
+      "Integrated 6 AWS cloud services (Lambda, Cognito, S3, SQS, ECS, ECR) with Docker containerization and GitHub Actions CI/CD pipelines, enabling automated, zero-downtime production deployments.",
+      "Implemented DocuSign electronic lease signing workflows and payment gateway integrations, cutting lease processing time by 70% and fully automating billing cycles for enterprise clients.",
+      "Built a shared frontend component library using React.js, TypeScript, Tailwind CSS, and Module Federation, enabling independent microfrontend deployments and reducing UI development time across teams by 40%.",
+    ],
+  },
+  {
+    name: "WaBot",
+    subtitle: "WhatsApp Sales & Customer Engagement Platform",
+    impact: "500+ businesses • 10,000+ daily messages • 99.5% uptime • Up to 350% sales conversion boost",
+    techStack: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MySQL",
+      "Redis",
+      "BullMQ",
+      "WebSocket",
+      "OpenAI API",
+      "Vector DB",
+      "Webhooks",
+      "Stripe",
+      "Razorpay",
+      "Meta WhatsApp API",
+    ],
+    bullets: [
+      "Developed a comprehensive WhatsApp automation platform that streamlines customer communication through AI-powered chatbots, campaign management, message templates, and workflow automation, serving 500+ businesses and enhancing sales engagement by 60%.",
+      "Built an OpenAI API-powered conversational chatbot with dedicated Vector DB knowledge bases per customer, tuning AI responses based on customer data and engagement for context-aware, real-time chatting and automated support.",
+      "Implemented Meta WhatsApp Business API integration with real-time webhooks for message delivery, read receipts, and interactive customer replies.",
+      "Engineered marketing campaign management with approved template messages, audience segmentation, and workflow-based automations triggered by customer engagement, interactions, and incoming messages.",
+      "Implemented real-time messaging using WebSocket, Redis caching for performance optimization, and BullMQ for queue management, enabling seamless handling of 10,000+ daily messages with 99.5% uptime and automated responses with 2-second average response time.",
+      "Integrated payment gateways (Stripe, Razorpay) and Meta's Facebook API for WhatsApp Business integration, delivering personalized engagement and smart product recommendations that boosted sales conversion by up to 350%.",
+    ],
+  },
+];
+
+export const skillGroups = [
+  {
+    category: "Frontend",
+    items: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "Python",
+      "Redux",
+      "Zustand",
+      "Context API",
+      "Tailwind CSS",
+      "Shadcn/UI",
+      "Ant Design",
+      "Material UI",
+      "Bootstrap",
+      "HTML5",
+      "CSS3",
+      "Vite",
+    ],
+  },
+  {
+    category: "Backend & AI",
+    items: [
+      "Node.js",
+      "NestJS",
+      "Express.js",
+      "REST APIs",
+      "GraphQL",
+      "WebSocket",
+      "Strapi CMS",
+      "Serverless APIs",
+      "RabbitMQ",
+      "OpenAI API",
+      "LLM Integration",
+      "Webhooks",
+      "JWT Authentication",
+    ],
+  },
+  {
+    category: "Cloud & DevOps",
+    items: [
+      "AWS Lambda",
+      "AWS ECS",
+      "AWS Cognito",
+      "AWS S3",
+      "AWS SQS",
+      "AWS ECR",
+      "Docker",
+      "GitHub Actions",
+      "CI/CD Pipelines",
+    ],
+  },
+  {
+    category: "Databases & ORM",
+    items: ["MySQL", "MongoDB", "Redis", "Vector DB", "Prisma ORM", "Firebase"],
+  },
+  {
+    category: "Architecture",
+    items: [
+      "Microservices",
+      "Microfrontends",
+      "Module Federation",
+      "Event-Driven Systems",
+      "Backend-for-Frontend (BFF)",
+      "RBAC",
+    ],
+  },
+  {
+    category: "Integrations & Methodologies",
+    items: [
+      "BullMQ",
+      "Stripe",
+      "Razorpay",
+      "DocuSign",
+      "NextAuth",
+      "Nodemailer",
+      "Resend",
+      "Google Maps API",
+      "Git / GitHub",
+      "Agile / Scrum",
+      "System Design",
+    ],
+  },
+];
+
+export const certifications = [
+  {
+    title: "Build an AI-powered Recruitment Assistant using Amazon Bedrock",
+    issuer: "AWS Skill Builder",
+  },
+  {
+    title: "Front End Developer Intern",
+    issuer: "Luminar Technohub",
+  },
+];
+
+export const education = [
+  {
+    degree: "Bachelor of Computer Applications (BCA)",
+    institution: "Calicut University",
+    location: "Palakkad, Kerala, India",
+    period: "June 2020 – March 2023",
+    details: "CGPA: 6.5",
+  },
+  {
+    degree: "Higher Secondary Education",
+    institution: "HSS Chalavara",
+    location: "Kerala, India",
+    period: "June 2018 – March 2020",
+    details: "",
+  },
+];
